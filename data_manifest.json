@@ -1,0 +1,702 @@
+[
+  {
+    "path": "00A_python/financial_data.xlsx",
+    "source": "00A_python/financial_data.xlsx",
+    "sha256": "345ed1f5814f778a38916b33cbc048989886f1a73564d9a1fe7ad44f6214a89e"
+  },
+  {
+    "path": "00B_ai/data/results_A.csv",
+    "source": "00B_ai/data/results_A.csv",
+    "sha256": "f6f96ba0aa6da634745b24e43e8c9e55c0982a5480e126ca1e7b45dcebc7f31f"
+  },
+  {
+    "path": "00B_ai/data/results_B.csv",
+    "source": "00B_ai/data/results_B.csv",
+    "sha256": "c2a38837740b05802dc1980af387cd6c8300ebf38b6066bd5f5cd37a1796d984"
+  },
+  {
+    "path": "02_liquidity/data/LICENSE_MOEX.txt",
+    "source": "02_liquidity/data/LICENSE_MOEX.txt",
+    "sha256": "0d668ba26ca39124bc9da3cc15c66898219ad6f12d116e18bfbf5d9309113058"
+  },
+  {
+    "path": "02_liquidity/data/close_price.csv",
+    "source": "02_liquidity/data/close_price.csv",
+    "sha256": "246c5f040cd2a49a3707d4f86b03027f91ac849da782be28eb7a07e2c561c68b"
+  },
+  {
+    "path": "02_liquidity/data/daily_2021.csv",
+    "source": "02_liquidity/data/daily_2021.csv",
+    "sha256": "33e0543680ba1f18d647f42ad6f058ca472b8f7c661b0280c6db636a2271df8b"
+  },
+  {
+    "path": "02_liquidity/data/examples/AFLT.json",
+    "source": "02_liquidity/data/examples/AFLT.json",
+    "sha256": "7415fed5a1477679b51a0dccc4668fee7d641345b8f2d6f479c50f49b401fc11"
+  },
+  {
+    "path": "02_liquidity/data/examples/AKRN.json",
+    "source": "02_liquidity/data/examples/AKRN.json",
+    "sha256": "727b54c3215e25c21e4495bcc46b674ab20e9fcbcae7b7cb49c9ea93e9683096"
+  },
+  {
+    "path": "02_liquidity/data/examples/RASP.json",
+    "source": "02_liquidity/data/examples/RASP.json",
+    "sha256": "99740036247cbbe3988fc548b8d7f0c1578c8fbb37e2eee9216c1304e6b9e604"
+  },
+  {
+    "path": "02_liquidity/data/instruments.csv",
+    "source": "02_liquidity/data/instruments.csv",
+    "sha256": "1c6f4c771304f0438bb86be9c42a27ef9d926e90926afaee3a3a1d5ce8fcea77"
+  },
+  {
+    "path": "02_liquidity/data/mcap.csv",
+    "source": "02_liquidity/data/mcap.csv",
+    "sha256": "4a63e3342fb0a9caf634e016351d861c51e14ea0ecff212e64985c273f1b0e5c"
+  },
+  {
+    "path": "02_liquidity/data/pe.csv",
+    "source": "02_liquidity/data/pe.csv",
+    "sha256": "64b56effe788a1d6fd389c012426e086541c11c082bb964de6889d984001e90a"
+  },
+  {
+    "path": "02_liquidity/data/sessions.csv",
+    "source": "02_liquidity/data/sessions.csv",
+    "sha256": "756181a62b46b25a0a167e5ad846d17543fc139ebd7bb3ea3da065bc5322cf25"
+  },
+  {
+    "path": "02_liquidity/data/trading_volume.csv",
+    "source": "02_liquidity/data/trading_volume.csv",
+    "sha256": "6e0bfa4f310e316644a64f99f5f0ea23990113e3e54d06e66a52c50cf9c2e3e2"
+  },
+  {
+    "path": "02_liquidity/results/capacity.csv",
+    "source": "02_liquidity/results/capacity.csv",
+    "sha256": "4ff51cb783a0bc118201aef2b06be8ec4a48d71614548e16b241fb37f4574d38"
+  },
+  {
+    "path": "02_liquidity/results/coverage.csv",
+    "source": "02_liquidity/results/coverage.csv",
+    "sha256": "1d3868c60f775869c60b64f1df5772f7d0ebc775140a554e243ab428c11095d3"
+  },
+  {
+    "path": "02_liquidity/results/scenarios.csv",
+    "source": "02_liquidity/results/scenarios.csv",
+    "sha256": "44fbeee73b0925fa4b7c4d09fc2b00f447bffc3bd5aff973cef3d2f2ddc93a71"
+  },
+  {
+    "path": "02_liquidity/results/universe.csv",
+    "source": "02_liquidity/results/universe.csv",
+    "sha256": "f567ea2ca08dbb12adaaefc8ef5ad7c5f88596839f24c4fc8388863e7a3eb629"
+  },
+  {
+    "path": "03_market_comparison/03_market_overview.xlsx",
+    "source": "03_market_comparison/03_market_overview.xlsx",
+    "sha256": "c5e6494b312b0e52e72f3a06eb983798b42bc35cef724ad92aedf10bf0727746"
+  },
+  {
+    "path": "03_market_comparison/data/SOURCES.md",
+    "source": "03_market_comparison/data/SOURCES.md",
+    "sha256": "c1630bcfe9df60c1f6c7025aba6407b079da764f5f09edb4dfdfe8322ecdaf20"
+  },
+  {
+    "path": "03_market_comparison/data/indices.csv",
+    "source": "03_market_comparison/data/indices.csv",
+    "sha256": "d8acf57b812a53db85835ee58a28cd18ba87a43cd4f70779e5424f1e3a33ea00"
+  },
+  {
+    "path": "03_market_comparison/data/macro/BIS_CPI_CN.csv",
+    "source": "03_market_comparison/data/macro/BIS_CPI_CN.csv",
+    "sha256": "5961af7170eeafd21c420f3ee52e6adfb16dce5b912d45de5932a41d087715c8"
+  },
+  {
+    "path": "03_market_comparison/data/macro/BIS_CPI_IN.csv",
+    "source": "03_market_comparison/data/macro/BIS_CPI_IN.csv",
+    "sha256": "2badb7dcda0992d9515680916a5e269fc56fca4a67c366cc214b9e454d5e5841"
+  },
+  {
+    "path": "03_market_comparison/data/macro/BIS_CPI_JP.csv",
+    "source": "03_market_comparison/data/macro/BIS_CPI_JP.csv",
+    "sha256": "0ecb63493d7e579d916d3ded937267a5759087b9b0af1906b20523b36003432e"
+  },
+  {
+    "path": "03_market_comparison/data/macro/CPIAUCNS.csv",
+    "source": "03_market_comparison/data/macro/CPIAUCNS.csv",
+    "sha256": "52d6eec947c99c72283439ca7277c0352ea8f28ce3b94351a6df0419c0080218"
+  },
+  {
+    "path": "03_market_comparison/data/macro/GDPC1.csv",
+    "source": "03_market_comparison/data/macro/GDPC1.csv",
+    "sha256": "baeee2625c8c7ccfe012dad710bfe3c59195059dc0442df46207b51576bec841"
+  },
+  {
+    "path": "03_market_comparison/data/macro/INDGDPRQPSMEI.csv",
+    "source": "03_market_comparison/data/macro/INDGDPRQPSMEI.csv",
+    "sha256": "b5755ac557c6ee9445cceece7faf39e63c12b1d0ed885cdb48d6966626f3b96d"
+  },
+  {
+    "path": "03_market_comparison/data/macro/IRLTLT01JPM156N.csv",
+    "source": "03_market_comparison/data/macro/IRLTLT01JPM156N.csv",
+    "sha256": "4356f7c687f42c478a022cb4bd3d6aaed05690c045277f48a09c34a9b0ee2e49"
+  },
+  {
+    "path": "03_market_comparison/data/macro/IRLTLT01USM156N.csv",
+    "source": "03_market_comparison/data/macro/IRLTLT01USM156N.csv",
+    "sha256": "5badcb0df885bea0dc271416217052093988c73438dfa7899550cf052745eef5"
+  },
+  {
+    "path": "03_market_comparison/data/macro/JPNRGDPEXP.csv",
+    "source": "03_market_comparison/data/macro/JPNRGDPEXP.csv",
+    "sha256": "6281f440e5f647adb30ad9630c9c6f54a64cdc32f62a0a71d5605508476b33e2"
+  },
+  {
+    "path": "03_market_comparison/data/macro/NBS_GDP_CN_YOY.csv",
+    "source": "03_market_comparison/data/macro/NBS_GDP_CN_YOY.csv",
+    "sha256": "d93cb9ceca9b5f1ef3d0352d051f71da44dc8911723d05830cae3ffe375dfbef"
+  },
+  {
+    "path": "03_market_comparison/data/macro/annual.csv",
+    "source": "03_market_comparison/data/macro/annual.csv",
+    "sha256": "1144ea9bdb0547f85bedf8de94b83f65fffcb9da1cdbcb1f6376fecd1b81e550"
+  },
+  {
+    "path": "03_market_comparison/data/macro/sources.md",
+    "source": "03_market_comparison/data/macro/sources.md",
+    "sha256": "0856ebd607f41c182f3d338d4a3c267d537cd771ac85cddf6bc846b7f32b6c9f"
+  },
+  {
+    "path": "03_market_comparison/data/manifest.csv",
+    "source": "03_market_comparison/data/manifest.csv",
+    "sha256": "99ed96a8a02045b9255a27b9598651f350b7387ace2057a70e9a0efcfe48d798"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarChina.xls",
+    "source": "03_market_comparison/data/nyu/DollarChina.xls",
+    "sha256": "36265df22a23fffef30ea761de282af6804a7964a409cf2fd8d0e6ca73cdd67e"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarChina22.xls",
+    "source": "03_market_comparison/data/nyu/DollarChina22.xls",
+    "sha256": "461283482c64a45fd6b1d239d4090387961503b20b8021faa1992a6c13f219aa"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarChina24.xls",
+    "source": "03_market_comparison/data/nyu/DollarChina24.xls",
+    "sha256": "b5ea4d9fc82c9776a38efc84572660c59d1eb9d75f421af17e877ee9209c21d5"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarEurope.xls",
+    "source": "03_market_comparison/data/nyu/DollarEurope.xls",
+    "sha256": "1e236bac1e64834bbfb82f9e2aa3c41cdafa914a37c5c32cd7d49db8aa8e8c1f"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarEurope22.xls",
+    "source": "03_market_comparison/data/nyu/DollarEurope22.xls",
+    "sha256": "538bb102a2a63eceaae341776cdadc200d454e0f801720293a14c624dd5a764b"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarEurope24.xls",
+    "source": "03_market_comparison/data/nyu/DollarEurope24.xls",
+    "sha256": "7736c4bb512ec9ec3cfcf247e45505d421518da0afeb0920009f1f3c456e4652"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarIndia.xls",
+    "source": "03_market_comparison/data/nyu/DollarIndia.xls",
+    "sha256": "d291562866ca9bad6123885676d2b3035ed7734741df4efdc919c7e4bf07bb16"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarIndia22.xls",
+    "source": "03_market_comparison/data/nyu/DollarIndia22.xls",
+    "sha256": "275e3332a13b0aeaf2112d557a9de879337859bb722e655c5d26ed81e402e919"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarIndia24.xls",
+    "source": "03_market_comparison/data/nyu/DollarIndia24.xls",
+    "sha256": "5437b12be77179a3334125ad1ee8ff8ee86bc35173474f17b0cf9e2c315f8b13"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarJapan.xls",
+    "source": "03_market_comparison/data/nyu/DollarJapan.xls",
+    "sha256": "1dffca49779478b5290d2f55f85adcbf0705ea0b1fc1d4f5182c6b96448c34f3"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarJapan22.xls",
+    "source": "03_market_comparison/data/nyu/DollarJapan22.xls",
+    "sha256": "61defd7bf2aaa02121c59b771de1df44cc1f98d97bad48a81cce50e82e91d054"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarJapan24.xls",
+    "source": "03_market_comparison/data/nyu/DollarJapan24.xls",
+    "sha256": "48e3e36227c3bd7c1cd016b925f4a280f0911ac6ed984662881fe0325b04fcda"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarUS.xls",
+    "source": "03_market_comparison/data/nyu/DollarUS.xls",
+    "sha256": "9c930283839351764f4eba646f0cea16d7af3ca5a620c8079897ad0ceb585d77"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarUS22.xls",
+    "source": "03_market_comparison/data/nyu/DollarUS22.xls",
+    "sha256": "e49990e943aee84a2562b4dd717db24199bfd0973bd69ef1429018df5e6032a0"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/DollarUS24.xls",
+    "source": "03_market_comparison/data/nyu/DollarUS24.xls",
+    "sha256": "ca34eb2a9b6f6d462ec9e56d68794c4c88dae435eb72b34baffc107a98063b0b"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfund.xls",
+    "source": "03_market_comparison/data/nyu/divfund.xls",
+    "sha256": "cc8f1d666d322faf65236ab9c6513ce3ff6052c52ccba7402c429fde629affc9"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfund22.xls",
+    "source": "03_market_comparison/data/nyu/divfund22.xls",
+    "sha256": "323ac0eb458b91f36216a9e0eb1bd23b4ef2958e894999951df04cb569eaa55f"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfund24.xls",
+    "source": "03_market_comparison/data/nyu/divfund24.xls",
+    "sha256": "39c1748916253bdf5d0577b3c6af76535673bdd239b2425775ec77e25efb42bf"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundChina.xls",
+    "source": "03_market_comparison/data/nyu/divfundChina.xls",
+    "sha256": "acbbd20bbab917450ad9627ca8b0005a201274cce3fab524c67b50d44451382b"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundChina22.xls",
+    "source": "03_market_comparison/data/nyu/divfundChina22.xls",
+    "sha256": "76e98f1ac278ca6979dfb9015788bfe5d5c6f381e8d056e20012c0ed2cf8711f"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundChina24.xls",
+    "source": "03_market_comparison/data/nyu/divfundChina24.xls",
+    "sha256": "788c09243d83a4e329428999826a8224c0132b42aaead6f8d468109f3bd27e04"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundEurope.xls",
+    "source": "03_market_comparison/data/nyu/divfundEurope.xls",
+    "sha256": "ff018422b58c2229c32dbb0f51de1d0286692c875f48314721a38b4026811bc9"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundEurope22.xls",
+    "source": "03_market_comparison/data/nyu/divfundEurope22.xls",
+    "sha256": "a26f966f2b5a7bf70a7feee53a7a72993d95606dcedd27437bbdf59c3f798f5e"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundEurope24.xls",
+    "source": "03_market_comparison/data/nyu/divfundEurope24.xls",
+    "sha256": "80582593a1fe0b0ff4a9eb57212c6d2b81220ad719937bede2430ebeb9d37491"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundIndia.xls",
+    "source": "03_market_comparison/data/nyu/divfundIndia.xls",
+    "sha256": "456e82546d6665d4ff692968a2fb7f6f1b7f057b4a83617b1eb9957d3c7d1a03"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundIndia22.xls",
+    "source": "03_market_comparison/data/nyu/divfundIndia22.xls",
+    "sha256": "16f50e7d38dbf2d66ef914aecf9439e99660160e93570112de87bd87bbd603c7"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundIndia24.xls",
+    "source": "03_market_comparison/data/nyu/divfundIndia24.xls",
+    "sha256": "918c850956f5b65de5253438deeb5408fbac3b8565f2085cfa2c24cced132745"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundJapan.xls",
+    "source": "03_market_comparison/data/nyu/divfundJapan.xls",
+    "sha256": "4a38ccf462eb50e0b4bc40825bdfee32e85a9217d3bcc93f795f6ab74eb273d8"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundJapan22.xls",
+    "source": "03_market_comparison/data/nyu/divfundJapan22.xls",
+    "sha256": "ab93763ba37bdb9b9900cd16b87cc993bef97d7b1b50d9c08ba1ad3c875f5c34"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/divfundJapan24.xls",
+    "source": "03_market_comparison/data/nyu/divfundJapan24.xls",
+    "sha256": "d5d8a64dadc871b2a424bcd45e977b02219de9bf1299565ca1e030b2f2376452"
+  },
+  {
+    "path": "03_market_comparison/data/nyu/pedata.xls",
+    "source": "03_market_comparison/data/nyu/pedata.xls",
+    "sha256": "e9b839c046a8ff2786d81faedc603cd91d7c6d8b2bad9f895d821e2d6bd1e04f"
+  },
+  {
+    "path": "03_market_comparison/results/industry_weights.csv",
+    "source": "03_market_comparison/results/industry_weights.csv",
+    "sha256": "6132aeeceec5a39917c4c2503f7814baa6911d710878b535e6daa03c2f130d1c"
+  },
+  {
+    "path": "03_market_comparison/results/market_overview.csv",
+    "source": "03_market_comparison/results/market_overview.csv",
+    "sha256": "cc5696cfb498561c31b2195e16cca8afad45749fe209e100788625a17ac79896"
+  },
+  {
+    "path": "04_financial_modeling/04_X5_model.xlsx",
+    "source": "04_financial_modeling/04_X5_model.xlsx",
+    "sha256": "9f727c546d80ff25829182ffd5ff30661541872fb7c633e33301828941813b7e"
+  },
+  {
+    "path": "04_financial_modeling/data/LICENSE_MOEX.txt",
+    "source": "04_financial_modeling/data/LICENSE_MOEX.txt",
+    "sha256": "fcd07e577f71eb1767307d94a3146cff841378df505cef275e54c5674b1072db"
+  },
+  {
+    "path": "04_financial_modeling/data/bigcapital.csv",
+    "source": "04_financial_modeling/data/bigcapital.csv",
+    "sha256": "b51056217da678aa7a01c00a699cf42cf9e3c370b4c873b4de4030ebb0ef0a8b"
+  },
+  {
+    "path": "04_financial_modeling/data/moex_2026-09-30.csv",
+    "source": "04_financial_modeling/data/moex_2026-09-30.csv",
+    "sha256": "2d6e3103733379b76ffa56bf26d5c2c5acf7334bb43da26f5faf36bd86c0659b"
+  },
+  {
+    "path": "04_financial_modeling/data/smartlab.csv",
+    "source": "04_financial_modeling/data/smartlab.csv",
+    "sha256": "6944c1f0a5258c4892492be13c7fd767da4c08f41112458155aeaf4a3faed57e"
+  },
+  {
+    "path": "04_financial_modeling/data/x5_reference.csv",
+    "source": "04_financial_modeling/data/x5_reference.csv",
+    "sha256": "eee4633699a17215a751cdab3a5a0635ad8d55ecb4af4e6265de8806a81cedf0"
+  },
+  {
+    "path": "04_financial_modeling/data/x5_table.html",
+    "source": "04_financial_modeling/data/x5_table.html",
+    "sha256": "35a52b49862ead54aa50173c33f61e27860ff8e920a88e688f485a21aaddf6ee"
+  },
+  {
+    "path": "04_financial_modeling/results/04_prediction_check_2025.csv",
+    "source": "04_financial_modeling/results/04_prediction_check_2025.csv",
+    "sha256": "91daea27e1c0a7be9de11a77ff2e35fecc3c83f608d41d58e93c9f7d9e9eeb09"
+  },
+  {
+    "path": "04_financial_modeling/results/04_screener_2026.csv",
+    "source": "04_financial_modeling/results/04_screener_2026.csv",
+    "sha256": "72c6654543b942f592a8bdb39928f8a37996feb304dabf2adffd9a62d0be728c"
+  },
+  {
+    "path": "04_financial_modeling/results/x5_cases.csv",
+    "source": "04_financial_modeling/results/x5_cases.csv",
+    "sha256": "163aea551e83d3392d6f6c3b7c6a7dc85b8aadf7cb74089310b3b2b6bf7fc9d1"
+  },
+  {
+    "path": "04_financial_modeling/results/x5_scenarios.csv",
+    "source": "04_financial_modeling/results/x5_scenarios.csv",
+    "sha256": "fce74d6e45f5a857224aeb4820ec3280194697d837f74d064f9f45e6dc0c884e"
+  },
+  {
+    "path": "04_financial_modeling/results/x5_simple.csv",
+    "source": "04_financial_modeling/results/x5_simple.csv",
+    "sha256": "a638f86f27d58859a01d7445dfef55d34313ceeb02140f9eaa33d757b3ae76be"
+  },
+  {
+    "path": "04_financial_modeling/results/x5_wacc_g.csv",
+    "source": "04_financial_modeling/results/x5_wacc_g.csv",
+    "sha256": "f9c51ce2b7bdc122d0cf0813e4ab4a38fd06aa7320b0b61c223afb83150ed5b9"
+  },
+  {
+    "path": "04_financial_modeling/sources/financial_and_operating_results_q2_2026.xlsx",
+    "source": "04_financial_modeling/sources/financial_and_operating_results_q2_2026.xlsx",
+    "sha256": "d16d7b8f71004de5f579268c08e12a09d7b989f4d09b0125361550be67ef520b"
+  },
+  {
+    "path": "04_financial_modeling/sources/financial_and_operating_results_q3_2026-1.xlsx",
+    "source": "04_financial_modeling/sources/financial_and_operating_results_q3_2026-1.xlsx",
+    "sha256": "92d1c10120f39ddc7901f133f8fc2b044132aa64a8a81c5c5600d8fe694b911b"
+  },
+  {
+    "path": "04_financial_modeling/sources/finansovaya-otchetnost_pao-kcz-iks5_6m2026.pdf",
+    "source": "04_financial_modeling/sources/finansovaya-otchetnost_pao-kcz-iks5_6m2026.pdf",
+    "sha256": "f8cdf6790982ff5c270f553859e37cca2bc7e510ced146916df649873ca972fd"
+  },
+  {
+    "path": "04_financial_modeling/sources/forecast_260724.pdf",
+    "source": "04_financial_modeling/sources/forecast_260724.pdf",
+    "sha256": "292ed1275470eac855b195bb29b0cffa04e4a9c7b939c2a7a6dd24b76d63ca33"
+  },
+  {
+    "path": "04_financial_modeling/sources/x5_q2_2026_financial_results_rus.pdf",
+    "source": "04_financial_modeling/sources/x5_q2_2026_financial_results_rus.pdf",
+    "sha256": "ef20fdc30d9ae6b4ac19513896238b68efe6c245bbbcf574cf53bd5bde137e4f"
+  },
+  {
+    "path": "05_hypotheses/data/LICENSE_MOEX.txt",
+    "source": "05_hypotheses/data/LICENSE_MOEX.txt",
+    "sha256": "0e24278495facc0f3bb62ee06ac8d43e2f85efb6dab7f58fb73bf3ce11bb9830"
+  },
+  {
+    "path": "05_hypotheses/data/README.md",
+    "source": "05_hypotheses/data/README.md",
+    "sha256": "a5ccb2063d257f3c172e299da31006190466c87ef7d7dad9d1450e6318cacde0"
+  },
+  {
+    "path": "05_hypotheses/data/common_tqbr.csv.gz",
+    "source": "05_hypotheses/data/common_tqbr.csv.gz",
+    "sha256": "0b670266902a3b410c56dfad363821a7c6bddc010a29e2eafb464c7c8d6c3d1c"
+  },
+  {
+    "path": "05_hypotheses/data/source.txt",
+    "source": "05_hypotheses/data/source.txt",
+    "sha256": "d6711f8864e5aa0ce77970ee9a444cb9f819287f481315f638b442a2bc6213b9"
+  },
+  {
+    "path": "05_hypotheses/data/weekly.csv.gz",
+    "source": "05_hypotheses/data/weekly.csv.gz",
+    "sha256": "3171fde504b3d57ca0e272a56bc75a1142fd28cb544542cf2dfc054e498b4385"
+  },
+  {
+    "path": "05_hypotheses/practice/05_sloan.csv",
+    "source": "05_hypotheses/practice/05_sloan.csv",
+    "sha256": "93c594abd03440b2708630a01d16610361a18aff3d552dbdff90af7f34a8e76f"
+  },
+  {
+    "path": "05_hypotheses/reference/annual.csv",
+    "source": "05_hypotheses/reference/annual.csv",
+    "sha256": "1a1bb3936d776324d0706225a313e7010e46fa444de1ec6ea1517499d68d9726"
+  },
+  {
+    "path": "05_hypotheses/reference/coefficients.csv",
+    "source": "05_hypotheses/reference/coefficients.csv",
+    "sha256": "032acf13f67a25f4b58728d38305e3d69ace805f291e9993b78e22da5e3167ca"
+  },
+  {
+    "path": "05_hypotheses/reference/deciles.csv",
+    "source": "05_hypotheses/reference/deciles.csv",
+    "sha256": "50d107a907022e39a35d622b585b2c2921c5e588e1d525669cb21aceb55aecd3"
+  },
+  {
+    "path": "05_hypotheses/reference/entry.csv",
+    "source": "05_hypotheses/reference/entry.csv",
+    "sha256": "437680d8de1afe0b6f32f4b21cb859b8c2f1587963d99dad9a345a56d864c035"
+  },
+  {
+    "path": "05_hypotheses/reference/event_profile.csv",
+    "source": "05_hypotheses/reference/event_profile.csv",
+    "sha256": "0b05d8241750877c8d3c88fd042bf80fe2c38975478209b7b5e640297771e20a"
+  },
+  {
+    "path": "05_hypotheses/reference/events.csv",
+    "source": "05_hypotheses/reference/events.csv",
+    "sha256": "af6a79bbdcb1d187530d17fd4bea5bfe96b5476b25c67e6bf72835e1d4170d0c"
+  },
+  {
+    "path": "05_hypotheses/reference/regressions.csv",
+    "source": "05_hypotheses/reference/regressions.csv",
+    "sha256": "5afcc10cffdcfaad45fe96834c084801eecfa8caca625d26930e10cc84a655b1"
+  },
+  {
+    "path": "05_hypotheses/reference/robustness.csv",
+    "source": "05_hypotheses/reference/robustness.csv",
+    "sha256": "5a4cf250813f8948a91e0f8af3602cf6623c6131f5678ccc42b9bb174fbef9aa"
+  },
+  {
+    "path": "05_hypotheses/reference/summary.csv",
+    "source": "05_hypotheses/reference/summary.csv",
+    "sha256": "f04e6b3c09885b20a5583280143dde74816bf6f2f686c41781977c9f58540cf2"
+  },
+  {
+    "path": "05_hypotheses/reference/windows.csv",
+    "source": "05_hypotheses/reference/windows.csv",
+    "sha256": "f27e1dc3bf238e436af6641d03a82413c6eeec225f661ee0ee5319e0ebb6fb22"
+  },
+  {
+    "path": "06_07_portfolios/LICENSE_PQR.txt",
+    "source": "06_07_portfolios/LICENSE_PQR.txt",
+    "sha256": "2b1ea43a9abcf135a6397ba6cfba79a602adfa94fffd3ee71e08267ca9efecc5"
+  },
+  {
+    "path": "06_07_portfolios/data/LICENSE_MOEX.txt",
+    "source": "05_hypotheses/data/LICENSE_MOEX.txt",
+    "sha256": "0e24278495facc0f3bb62ee06ac8d43e2f85efb6dab7f58fb73bf3ce11bb9830"
+  },
+  {
+    "path": "06_07_portfolios/data/bridge.csv",
+    "source": "06_07_portfolios/data/bridge.csv",
+    "sha256": "bbcaee00a637d60c92825de7f2f971ac5af75fd4227a95dd2232841fd94a4ff8"
+  },
+  {
+    "path": "06_07_portfolios/data/close_price.csv",
+    "source": "02_liquidity/data/close_price.csv",
+    "sha256": "246c5f040cd2a49a3707d4f86b03027f91ac849da782be28eb7a07e2c561c68b"
+  },
+  {
+    "path": "06_07_portfolios/data/common_tqbr.csv.gz",
+    "source": "05_hypotheses/data/common_tqbr.csv.gz",
+    "sha256": "0b670266902a3b410c56dfad363821a7c6bddc010a29e2eafb464c7c8d6c3d1c"
+  },
+  {
+    "path": "06_07_portfolios/data/mcap.csv",
+    "source": "02_liquidity/data/mcap.csv",
+    "sha256": "4a63e3342fb0a9caf634e016351d861c51e14ea0ecff212e64985c273f1b0e5c"
+  },
+  {
+    "path": "06_07_portfolios/data/pe.csv",
+    "source": "02_liquidity/data/pe.csv",
+    "sha256": "64b56effe788a1d6fd389c012426e086541c11c082bb964de6889d984001e90a"
+  },
+  {
+    "path": "06_07_portfolios/data/pqr-0.4.1.tar.gz",
+    "source": "06_07_portfolios/data/pqr-0.4.1.tar.gz",
+    "sha256": "dc6e14fef79c2b0fd7e8fe0867d2acf4ed4166563efdab5f5788320dccb87b75"
+  },
+  {
+    "path": "06_07_portfolios/data/pqr_reference.npz",
+    "source": "06_07_portfolios/data/pqr_reference.npz",
+    "sha256": "4e3d2c477dd8d687d15adee16437dcd63591cb55b749412c2505e58da420e413"
+  },
+  {
+    "path": "06_07_portfolios/data/source.txt",
+    "source": "05_hypotheses/data/source.txt",
+    "sha256": "d6711f8864e5aa0ce77970ee9a444cb9f819287f481315f638b442a2bc6213b9"
+  },
+  {
+    "path": "06_07_portfolios/data/trading_volume.csv",
+    "source": "02_liquidity/data/trading_volume.csv",
+    "sha256": "6e0bfa4f310e316644a64f99f5f0ea23990113e3e54d06e66a52c50cf9c2e3e2"
+  },
+  {
+    "path": "06_07_portfolios/pqr/__init__.py",
+    "source": "06_07_portfolios/pqr/__init__.py",
+    "sha256": "d5469f3a4d21e5deb07f6ce02815e38cb61670f772c6e6f2b41d5ef515d0c300"
+  },
+  {
+    "path": "06_07_portfolios/pqr/core/__init__.py",
+    "source": "06_07_portfolios/pqr/core/__init__.py",
+    "sha256": "bb010e8ba2b0493e81513765ecb2aa308026c4d8318aa715be6b0b8c972615b6"
+  },
+  {
+    "path": "06_07_portfolios/pqr/core/allocation.py",
+    "source": "06_07_portfolios/pqr/core/allocation.py",
+    "sha256": "0bd4433a25e233d41d9c9d471b73c7cf53908f30cdfee9151384210d2d5f500e"
+  },
+  {
+    "path": "06_07_portfolios/pqr/core/benchmark.py",
+    "source": "06_07_portfolios/pqr/core/benchmark.py",
+    "sha256": "c88d5d2e35691f7b1b4e9bc3618bc2638aff3f7b165660eddb706279606faa88"
+  },
+  {
+    "path": "06_07_portfolios/pqr/core/portfolio.py",
+    "source": "06_07_portfolios/pqr/core/portfolio.py",
+    "sha256": "73fe5da22ae29dd88452edec804689cfba3aa14f715c77c13c4b7d52988fd481"
+  },
+  {
+    "path": "06_07_portfolios/pqr/core/returns.py",
+    "source": "06_07_portfolios/pqr/core/returns.py",
+    "sha256": "97abf3e85ee81c96dae8113cbc4d99bdf7ea7e20aa04af3ff07fd70149fca8e4"
+  },
+  {
+    "path": "06_07_portfolios/pqr/factors/__init__.py",
+    "source": "06_07_portfolios/pqr/factors/__init__.py",
+    "sha256": "e479d53f5f10d22fbb675beaf1c70a8d4e473065bc1f686bac469e5ddad81377"
+  },
+  {
+    "path": "06_07_portfolios/pqr/factors/models.py",
+    "source": "06_07_portfolios/pqr/factors/models.py",
+    "sha256": "b413212c9dc9664e9ac988211f7a7df49b649f6854f34a15ca7fc471d37b8284"
+  },
+  {
+    "path": "06_07_portfolios/pqr/factors/regressions.py",
+    "source": "06_07_portfolios/pqr/factors/regressions.py",
+    "sha256": "b96032c0a3ad28f7ca79bb51ac9fc0a915b3c7e5f8c8c633a869e4c54a6ace5b"
+  },
+  {
+    "path": "06_07_portfolios/pqr/factors/strategies.py",
+    "source": "06_07_portfolios/pqr/factors/strategies.py",
+    "sha256": "37b13d12b7df6bfc2fa7941312d916220f281be93e8d60361b313dd90bbb7428"
+  },
+  {
+    "path": "06_07_portfolios/pqr/factors/transforms.py",
+    "source": "06_07_portfolios/pqr/factors/transforms.py",
+    "sha256": "039eef6339013f968c89cac34880e5625c4a647d6904e35e08f4e1b290b96602"
+  },
+  {
+    "path": "06_07_portfolios/pqr/metrics/__init__.py",
+    "source": "06_07_portfolios/pqr/metrics/__init__.py",
+    "sha256": "3ead94f29a7e18427e49aa9bbf7306e8fa8becac244e6104cd6052d48f28ce62"
+  },
+  {
+    "path": "06_07_portfolios/pqr/metrics/_infer.py",
+    "source": "06_07_portfolios/pqr/metrics/_infer.py",
+    "sha256": "5dc68980766aa603be891e944965868ff08332bf1a0c2863aabb119e1b252e6d"
+  },
+  {
+    "path": "06_07_portfolios/pqr/metrics/benchmark_based.py",
+    "source": "06_07_portfolios/pqr/metrics/benchmark_based.py",
+    "sha256": "aab3a38b0e5a53a1b18e36db6c88b0772a684dfc12d4d9bf7ccd320b39eb1d4a"
+  },
+  {
+    "path": "06_07_portfolios/pqr/metrics/dashboard.py",
+    "source": "06_07_portfolios/pqr/metrics/dashboard.py",
+    "sha256": "e5dcac3bfe4dc96e624a18d398418f0a9b4030e3d86e5fb620c5e07aa3144ce5"
+  },
+  {
+    "path": "06_07_portfolios/pqr/metrics/holdings_based.py",
+    "source": "06_07_portfolios/pqr/metrics/holdings_based.py",
+    "sha256": "0179ef5a92866bf0baedfb726a9b911536da50b3bdecf415d6a13b20e316f15d"
+  },
+  {
+    "path": "06_07_portfolios/pqr/metrics/returns_based.py",
+    "source": "06_07_portfolios/pqr/metrics/returns_based.py",
+    "sha256": "0fbc867279a98daee72554e4e996740b9238739ff91bca34b43774826ffde44d"
+  },
+  {
+    "path": "06_07_portfolios/pqr/tests/__init__.py",
+    "source": "06_07_portfolios/pqr/tests/__init__.py",
+    "sha256": "4b3681cddaf7a45b53fef6f8216e89f461d78d7fc0fbc3bc23521a659b668f89"
+  },
+  {
+    "path": "06_07_portfolios/pqr/tests/monkey.py",
+    "source": "06_07_portfolios/pqr/tests/monkey.py",
+    "sha256": "d48e150a23b2342f8a8d5c12b59e806bde1d1f44a3a00986108ac432f4aa786f"
+  },
+  {
+    "path": "06_07_portfolios/pqr/tests/opportunities.py",
+    "source": "06_07_portfolios/pqr/tests/opportunities.py",
+    "sha256": "ef6f1caa798841b13da3eb82d5a05012087977065df2883084481bffba8f0ddf"
+  },
+  {
+    "path": "06_07_portfolios/pqr/tests/statistical.py",
+    "source": "06_07_portfolios/pqr/tests/statistical.py",
+    "sha256": "34590866f4e320e25f21370f72b085878c6d1d1aaf98c0ae63a2636f3f4de58a"
+  },
+  {
+    "path": "06_07_portfolios/pqr/utils.py",
+    "source": "06_07_portfolios/pqr/utils.py",
+    "sha256": "7b6791a6dfd57e9031d38bf9f665ada3686799e7e74f7eb59178a1a2780c0b3d"
+  },
+  {
+    "path": "06_07_portfolios/results/07_01_grid.csv",
+    "source": "06_07_portfolios/results/07_01_grid.csv",
+    "sha256": "b43be59a92ec927787bacb9d86f1dcd29b4eba6fa3d513a68ea87f763f38d689"
+  },
+  {
+    "path": "06_07_portfolios/results/07_01_selection.json",
+    "source": "06_07_portfolios/results/07_01_selection.json",
+    "sha256": "116f4c61096557c4e15c2b1c64a00ef852dbc30a225a8c21b77724a54c47f288"
+  },
+  {
+    "path": "06_07_portfolios/results/07_01_train.csv",
+    "source": "06_07_portfolios/results/07_01_train.csv",
+    "sha256": "99ebee3fe07d121523bbf34348d49c7494ca8c1d798c4e1c2d447a7c1fff8c54"
+  },
+  {
+    "path": "06_07_portfolios/results/07_02_costs.csv",
+    "source": "06_07_portfolios/results/07_02_costs.csv",
+    "sha256": "b1c0a939b5aed61c69db4ad46760612f1698fec5a469773a5ff97def60c5c57e"
+  },
+  {
+    "path": "06_07_portfolios/results/07_02_rules.csv",
+    "source": "06_07_portfolios/results/07_02_rules.csv",
+    "sha256": "8e6197c08c22cea0de0697e8612dcce23a7ad98b4831e1cb9c3ad5981a78a911"
+  },
+  {
+    "path": "06_07_portfolios/results/07_02_stress.csv",
+    "source": "06_07_portfolios/results/07_02_stress.csv",
+    "sha256": "d0e9f3648f08b86b303c04b03264b8fe2b195157e626e1a6a7c356bf4e831808"
+  }
+]
